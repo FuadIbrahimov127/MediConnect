@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/v1/:path*", "destination": "https://mediconnect-cygp.onrender.com/v1/:path*" },
+    { "source": "/__dev/:path*", "destination": "https://mediconnect-cygp.onrender.com/__dev/:path*" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
