@@ -1,4 +1,3 @@
-
 import type { Language, NotificationPreferenceDto } from '@mediconnect/shared';
 import { useState, type FormEvent } from 'react';
 import { authApi, profileApi } from '../../api/auth';
